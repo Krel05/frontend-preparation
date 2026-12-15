@@ -124,6 +124,7 @@ function Hello(name) {
     <>
       <div className="test">
         <h2>Hello {name.name} from {name.from}</h2>
+        <p>This is to test branching</p>
       </div>
     </>
   )
