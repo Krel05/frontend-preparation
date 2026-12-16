@@ -1,0 +1,84 @@
+:root {
+    --heading-color: #1F314F;
+    --text-color: #68778D;
+    --background-color: #D5E1EF;
+    --card-background-color: #FFFFFF;
+
+    --heading-font-family: "Outfit", Sans-Serif;
+    --heading-font-size: 22px;
+    --heading-line-height: 120%;
+    --heading-letter-spacing: 0;
+
+    --text-font-family: "Outfit", Sans-Serif;
+    --text-font-size: 15px;
+    --text-line-height: 140%;
+    --text-letter-spacing: 0.2px;
+
+}
+
+body {
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+}
+
+
+.qr {
+    background-color: var(--card-background-color);
+    border-radius: 20px;
+    width: 320px;
+    height: 499px;
+}
+
+.qr img {
+    width: 288px;
+    height: 288px;
+    position: relative;
+    top: 16px;
+
+    margin-left: 16px;
+
+    border-radius: 10px;
+}
+
+.qr h2 {
+    font-family: var(--heading-font-family);
+    font-size: var(--heading-font-size);
+    line-height: var(--heading-line-height);
+    letter-spacing: var(--heading-letter-spacing);
+    color: var(--heading-color);
+    font-weight: 700;
+
+}
+
+.qr p {
+    font-family: var(--text-font-family);
+    font-size: var(--text-font-size);
+    line-height: var(--text-line-height);
+    letter-spacing: var(--text-letter-spacing);
+    color: var(--text-color);
+    font-weight: 400;
+
+}
+
+.qr .text {
+    width: 288px;
+    height: 131px;
+
+    position: relative;
+    top: 24px;
+
+    margin-left: 16px;
+    padding: 0;
+
+    text-align: center;
+}
+
+footer {
+    margin-top: 1rem;
+}
