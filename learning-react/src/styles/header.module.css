@@ -1,0 +1,18 @@
+.title {
+    color: #ddd;
+    font-size: 2rem;
+}
+
+.div {
+    background-color: #7a0000;
+    width: 100%;
+    padding: 1rem;
+}
+
+.hamburger::before {
+    content: "\2630";
+}
+
+.hamburgerShow::before {
+    content: "\00D7";
+}
