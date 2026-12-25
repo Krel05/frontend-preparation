@@ -1,0 +1,15 @@
+:root {
+    --primary-color-light: #e96767;
+    --primary-color-strong: #4b0202;
+    --secondary-color-light: #b3d0f7;
+    --secondary-color-strong: #042249;
+    --font-family: "Google Sans", sans-serif;
+}
+
+* {
+    padding: 0;
+    margin: 0 auto;
+    box-sizing: border-box;
+
+    font-family: var(--font-family);
+}
