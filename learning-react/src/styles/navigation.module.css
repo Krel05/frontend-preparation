@@ -4,4 +4,19 @@
 
 .navigationShow {
     display: flex;
+    flex-direction: column;
+    background-color: #7a0000;
+    text-align: center;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    padding: 1rem;
+    font-size: 1rem;
+    border-bottom: 1px solid #000;
+}
+
+a:first-of-type::before {
+    content: "\2666";
 }

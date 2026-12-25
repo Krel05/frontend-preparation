@@ -1,12 +1,29 @@
 .title {
-    color: #ddd;
-    font-size: 2rem;
+    color: var(--secondary-color-strong);
+    font-size: 1.5rem;
+    font-weight: 700;
+    padding: 0.5rem;
+    text-align: center;
 }
 
 .div {
-    background-color: #7a0000;
+    background-color: var(--primary-color-light);
     width: 100%;
-    padding: 1rem;
+    margin: 0 auto;
+
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.hamburger,
+.hamburgerShow {
+    background-color: var(--primary-color-light);
+    border-style: none;
+    width: 24px;
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+
+    color: var(--secondary-color-strong);
 }
 
 .hamburger::before {
@@ -15,4 +32,13 @@
 
 .hamburgerShow::before {
     content: "\00D7";
+}
+
+.logo {
+    padding: 0;
+    margin: 0.5rem;
+    width: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
